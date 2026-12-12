@@ -1,0 +1,1130 @@
+Package: aquamarine
+Architecture: amd64
+Version: 0.9.2-sekai9
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.119), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libinput10 (>= 1.26.0), libopengl0, libseat1 (>= 0.5.0), libstdc++6 (>= 13.1), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), hyprutils
+Filename: pool/main/aquamarine_0.9.2-sekai9_amd64.deb
+Size: 411304
+MD5sum: 6f19924812266f8fe2b05bbc11186046
+SHA1: b19cf8cdcb423e29a0e0b39795680f696d92173b
+SHA256: febd9dfab50f20e0dd7a989e96a1fcf3342015525e0e074a3a4f3307f40590d3
+SHA512: c291e882a7d053ac2714254dc6f10a3eb31a67abcadb12015e318ab490aaf22e10473b9c015f1d176b6cea74940b16e376a3d80ef05e6253eaca462b1b835614
+Description: Hyprland rendering and backend library
+ Built from upstream source for SekaiOS.
+
+Package: hyprbars
+Architecture: amd64
+Version: 0.50.0-sekai71
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.14), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.3), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13.1), worldlink-legacy (= 0.50.1-sekai71)
+Filename: pool/main/hyprbars_0.50.0-sekai71_amd64.deb
+Size: 123376
+MD5sum: bb71eb0be3d5d0c541fa838131442bf1
+SHA1: 1268a888b9c9b4a9b63039505b5d521851749b27
+SHA256: a2add6e5aaa77d87918b12da8b03f9b412339691aaeabfd0b6f42558796123c5
+SHA512: 4491421d6482ed95fa603285c969254a87bb929fb926b9cb9b91db8e0b92094271c9f1e447894ec2d528e4891e47f91720cff701898ea509fe6be941a53032dc
+Description: Window title bars for WorldLink Legacy (from hyprland-plugins)
+ Built from upstream source for SekaiOS.
+
+Package: hyprcursor
+Architecture: amd64
+Version: 0.1.12-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: hyprlang (>= 0.6.3), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.3), libglib2.0-0t64 (>= 2.12.0), librsvg2-2 (>= 2.46.0), libstdc++6 (>= 13.1), libtomlplusplus3t64 (>= 3.2.0), libzip5 (>= 1.0)
+Filename: pool/main/hyprcursor_0.1.12-sekai2_amd64.deb
+Size: 195680
+MD5sum: f255fdc8821ff2e3b873a1c16d64cd24
+SHA1: 0c5eaea402a3725c36cb7ecf464f69f7c2e5d4de
+SHA256: 415449cfae94559237fdee5cc976347cc8db6c9b36e067cc870cded9c95c04d4
+SHA512: 199dfbe24665ad21d537e9074f3d3b6153155eb5a3ae98313ced71f102a4c52903631c3120c9818ff4b4c31f873506a0f5ad9aab8e982794c45a437b45615b5f
+Description: Hyprland cursor theme format library
+ Built from upstream source for SekaiOS.
+
+Package: hyprexpo
+Architecture: amd64
+Version: 0.50.0-sekai71
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), worldlink-legacy (= 0.50.1-sekai71)
+Filename: pool/main/hyprexpo_0.50.0-sekai71_amd64.deb
+Size: 52228
+MD5sum: 83a7296e6a0979156428f281994dfc16
+SHA1: 4f0c1304b5ca7397900f925ce07d0544e993fb94
+SHA256: 31aad035d11b1544b706aee3c4c3bbf40c312f6a7162f5bb6ced8b2efa2895dc
+SHA512: 8ff085821d951e663c3b015730bcdc85756c543727d3d3e8e529b208f47204a03ace1760903afb7b423e5a25f87b9c9930a4b45f35e4fc32de9a34bdf0ecfdb1
+Description: Hyprland plugin: workspace overview (task view)
+ Built from upstream source for SekaiOS.
+
+Package: hyprgraphics
+Architecture: amd64
+Version: 0.1.5-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: hyprutils (>= 0.8.1), libc6 (>= 2.29), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.3), libjpeg62-turbo (>= 1.3.1), libmagic1t64 (>= 5.12), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13), libwebp7 (>= 1.5.0)
+Filename: pool/main/hyprgraphics_0.1.5-sekai2_amd64.deb
+Size: 67096
+MD5sum: 4d4a9797eb77711d8120247ec98d9812
+SHA1: 3971d5bac9604c3407794a5576778652842e9e07
+SHA256: a0f3dbdccf3a88335a6f63211ce087d4fec80dbba84eb3e96895e4c59c2fdc77
+SHA512: 0534487fe8baf32c178bee984a8a502b878c490fb31b46c0163a1f1d3a71e132480e1a4b2f14c13caf205025a484853f76f4b622e90dfa7296c8043c6eeb3acf
+Description: Hyprland graphics resource library
+ Built from upstream source for SekaiOS.
+
+Package: hyprland-protocols
+Architecture: amd64
+Version: 0.6.4-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Filename: pool/main/hyprland-protocols_0.6.4-sekai2_amd64.deb
+Size: 8128
+MD5sum: 97efc93a6e3fa3e2541bfe8c11340edb
+SHA1: 668b957f6e9434f7adef10a99633c718c2d84079
+SHA256: 6d9c033d7ca94b8fedad8c50c383e8f0ceeb42f17a6186c4b922c226824ec26f
+SHA512: da6b355a7064b0a6ac4f925cc38d3a424c34d9776289597da5f9a9478e030bd7c4b8e3cc80c3db0863492ab9ead8c15b4211d36d763d8870d1c59d10fdfa87cf
+Description: Hyprland-specific Wayland protocols
+ Built from upstream source for SekaiOS.
+
+Package: hyprland
+Architecture: all
+Version: 0.50.1-sekai71
+Priority: optional
+Section: oldlibs
+Maintainer: SekaiOS <sekai@localhost>
+Depends: worldlink-legacy (>= 0.50.1-sekai71)
+Filename: pool/main/hyprland_0.50.1-sekai71_all.deb
+Size: 1136
+MD5sum: d339fdcccfe99df178fa67298ccf6671
+SHA1: 2562bb611f4fd87ba0170fc0ed88324ffd22b716
+SHA256: 7cc9774882b92172e195e32e8a076effe0a8cd75943f862c996c60144e1cd860
+SHA512: 26d324e2ea0911305aa86605b6b2a53178fc790bc0908226bba05a17e7bb57bb0e9f4ce381b22427fcdeaf38c719499c9e68727b16fd4ae1ba6897a4b4d1cf2c
+Description: transitional package - the Hyprland fork is now worldlink-legacy (WorldLink Legacy)
+ SekaiOS renamed its Hyprland fork to WorldLink Legacy. This empty package
+ only moves installed systems over to worldlink-legacy; it can be removed.
+
+Package: hyprlang
+Architecture: amd64
+Version: 0.6.3-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: hyprutils (>= 0.8.1), libc6 (>= 2.38), libgcc-s1 (>= 4.3), libstdc++6 (>= 13)
+Filename: pool/main/hyprlang_0.6.3-sekai2_amd64.deb
+Size: 93308
+MD5sum: cda6d341bfb8d4e8013ce6257347b7aa
+SHA1: 9985cf07c6672758c0fa38dba42e2f055c861ca0
+SHA256: 3c9ee3571d77d9c8b9661231c81d1ca2b1d606314d08081148cd07496e88d461
+SHA512: c1a21ba2850717414b4219098037a8f15121f4426e99a6308abc7bcc83ea2baaa4420c2d523a06100b46b25d68d9b2d30d6c672fe28c076ef2f30626ee16f172
+Description: Hyprland configuration language parser
+ Built from upstream source for SekaiOS.
+
+Package: hyprutils
+Architecture: amd64
+Version: 0.8.1-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 4.3), libpixman-1-0 (>= 0.25.2), libstdc++6 (>= 13)
+Filename: pool/main/hyprutils_0.8.1-sekai2_amd64.deb
+Size: 124692
+MD5sum: 28e1e3119529ab63ed8a2d6933ee1b73
+SHA1: e3fba9d927adaa094f11ec9244d4514e90460b3c
+SHA256: 3d933e349f555f7afa0606612cb071a7361748cd97f956afcfa4fc7d8a08315b
+SHA512: 7f02e6b91a023a115eb245f2c6bf1848fdf64709d7743bf0402ab4c6d9d19b4deaa08739605396b343f59022cef7a6bd2c322bc979a23ce3805e4f823f4c804a
+Description: Hyprland utility library
+ Built from upstream source for SekaiOS.
+
+Package: hyprwayland-scanner
+Architecture: amd64
+Version: 0.4.5-sekai2
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.3), libpugixml1v5 (>= 1.4), libstdc++6 (>= 13.1)
+Filename: pool/main/hyprwayland-scanner_0.4.5-sekai2_amd64.deb
+Size: 75796
+MD5sum: e19bb21fb7938a25ef9997635f93aca3
+SHA1: 992a476e9e9448ccbc7cb77d0f5debb675b7a6c9
+SHA256: 8124cc71dd7d404be68ef6f6223d1d03d116c274123f2244dae799f40b694a75
+SHA512: 9e93c05457ece336ff988262d9cac0110d1886cc7c39c403d268f34ca2d3d47a24dac0c40a0f91cdc918470ee4b795c76b2d3b0fb1d9776139226d2f41ab577b
+Description: Hyprland Wayland protocol C++ generator
+ Built from upstream source for SekaiOS.
+
+Package: labwc
+Architecture: all
+Version: 1:0.20.3-1~bpo13+sekai69
+Priority: optional
+Section: oldlibs
+Maintainer: Lab Wayland Compositor Team <team+labwc@tracker.debian.org>
+Installed-Size: 12
+Depends: worldlink (>= 1:0.20.3-1~bpo13+sekai69)
+Filename: pool/main/labwc_0.20.3-1~bpo13+sekai69_all.deb
+Size: 4704
+MD5sum: c7e822bfdcdd41d7662ed2c418730b30
+SHA1: 4aa131bb61d3e9fbf64b7ec719c3ec8632df2d76
+SHA256: 2ce9fd6794574e669ae770c439d369a1ef795f2dec36b5ca7751b8d1144d4484
+SHA512: 407b5012d8cee98e0da373ecf14c0fd470a4e9514873161a4eae82c379348c090416f716d2402831ea2692b63909a3110480f14cedae99d3dd6342d651affb79
+Homepage: https://labwc.github.io/
+Description: transitional package - labwc is now worldlink (WorldLink)
+ SekaiOS renamed its labwc fork to WorldLink. This empty package only
+ moves installed systems over to worldlink; it can be removed.
+
+Package: libdrm-amdgpu1
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 73
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
+Filename: pool/main/libdrm-amdgpu1_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 24876
+MD5sum: 34c68c59913fca7d2d4395c4b01697f2
+SHA1: bce852b401ca6eb5acd65453dd29a452a568dcb4
+SHA256: b1b2966e0b92c6d40ecd9dfc91c8b7ab4bccc59b8c29b4ee6ee6778c364c4242
+SHA512: 0e9453ba85f1b02fce56f4463fcf0f57ed2f26e39fb3ac829d3bb49aa3353894d24398b0f310e31a92243ab9c3e12d5e18aa03a0c0e869ffcec041201d8bd6be
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-common
+Architecture: all
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 43
+Filename: pool/main/libdrm-common_2.4.134-3~bpo13+sekai1_all.deb
+Size: 9572
+MD5sum: bc481d601bdf8fc17b967aa25add0d05
+SHA1: 38f9315c2191201aece8cef0f787a83328c8f92b
+SHA256: 2d9cd95565abeac168c8248c7ca286891e876b42eae0dbbffb94f20082774dfe
+SHA512: 65856de3c187a9b95d2c6bb9a5945b429a91e53d800e666b2b9d44c0a99e499fc57c65484579a91a688d24009b5c36b14da07caf0bfaea3e26a52d39e8084272
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- common files
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides common files for libdrm.
+
+Package: libdrm-freedreno1
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 67
+Depends: libc6 (>= 2.17), libdrm2 (>= 2.4.108)
+Filename: pool/main/libdrm-freedreno1_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 22808
+MD5sum: 537da115d05f016142811979b0462a17
+SHA1: 8c329d41036b2fb7f36193a7af9e9bc53cb725e7
+SHA256: 2950dc1ba3b95cd1edf0124ce2de46b0ccb2e201e13177140098964f8464146e
+SHA512: 6903ed4f834cd07578401a75ad3e5d5c13b71b13944250085d0fd05f79c9827758eb4adfc65941ae3e34f9d5c58c170bf42973c7a5a06941e8d9bfd8cbecd42a
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to msm/kgsl kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-intel1
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 174
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.108), libpciaccess0
+Filename: pool/main/libdrm-intel1_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 64976
+MD5sum: 9cfffe47d406222007eeb53500834a59
+SHA1: c3aaf96dfb01cfd1f333cd9e566148e8b2ffab22
+SHA256: af732ee97e45aac4cbdf3550b8cac3880d9e033e31862cfe60ee8d9b3734e648
+SHA512: a3d38d7f3afc47a982cb47240ff152a651704bd73bf2711a7d8187ec8f2eb7d8e990518987151c6b98a7d31a285b08b0facf7335e9347f3e41d30817ccfb09ab
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to intel-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-nouveau2
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 63
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
+Filename: pool/main/libdrm-nouveau2_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 20776
+MD5sum: 059a77877b94d15eb52b7ce974aaf924
+SHA1: 891cb57e97fade3ef9350c6f125db62415e8dc3c
+SHA256: 31bab118128af4f10f6fcfedec44b394e12aeb5d38ad47d194c633d1e7d3f9d1
+SHA512: 0eaf8d51f7d63b3e64885a42f4995d3f6dc6a79164a1572bf581cc21b6611628e2c420f80c54ce631bb3d577215b136816d7ab90de035781627533dffaa4bb9b
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to nouveau-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-radeon1
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 75
+Depends: libc6 (>= 2.4), libdrm2 (>= 2.4.108)
+Filename: pool/main/libdrm-radeon1_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 23456
+MD5sum: c9ef47900c39db39bb7f841f6aebe042
+SHA1: 939ca575c8378810915ffdce3a6512cfe16c1b41
+SHA256: 2be38d07cb47939d149bcada0f346cea9616b05033307baebbec1408cbd0e13d
+SHA512: 05a22cb243335b41b7a307eaa9445b88d6a05bd162b7653b030b44b6027ef60bb68c5701464275da3bc2ed44dacd3d990cce0187615ee6a88b4b442f58621cbd
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to radeon-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm2
+Architecture: amd64
+Version: 2.4.134-3~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 120
+Depends: libdrm-common (>= 2.4.134-3~bpo13+sekai1), libc6 (>= 2.38)
+Filename: pool/main/libdrm2_2.4.134-3~bpo13+sekai1_amd64.deb
+Size: 40340
+MD5sum: d8e9d85e84c5a75385ca61e643177294
+SHA1: fecb4d9b6840e0aab5756a49d1cbb370276af39e
+SHA256: 49b80f208a04ffb3e394e7117b2212d0e78c1188f1f378a7e373cb5710ffd290
+SHA512: 9574f973baa63658f926f48e431da1712ba7345d90dd2c367adf10d7557eae1cfb2a0af7ccaa1457f16570d4b6672b6947f9bc5c5974d8d6e07bbad5c98eea05
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the runtime environment for libdrm.
+
+Package: libhidapi-hotplug-hidraw0
+Architecture: amd64
+Version: 0.15.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: hidapi-hotplug
+Maintainer: Adam Honse <calcprogrammer1@gmail.com>
+Installed-Size: 42
+Depends: libc6 (>= 2.34), libudev1 (>= 183)
+Filename: pool/main/libhidapi-hotplug-hidraw0_0.15.0-1_trixie_amd64.deb
+Size: 11184
+MD5sum: ec1f588a4729b52ffad0e78564f30cdf
+SHA1: da0e92d87cab3674459cc410e1d6a70546a81d1d
+SHA256: 4c12ad429aad50b6e38ff7a04be37268a2401b76884d4067f70ed9df37ebbd2d
+SHA512: 2de36206c02e00601dd90ad6fffa14581c6249b58d61467e09f166273a6fcac10a9093015ac41521b6304ced5e74ca504e986e93f8b5fe8b9241f49b10f14d30
+Homepage: https://gitlab.com/OpenRGBDevelopers/hidapi-hotplug.git
+Description: Multi-Platform library for communication with HID devices with hotplug support (hidraw backend)
+ HIDAPI is a multi-platform library enabling applications to easily
+ interface with Bluetooth and USB HID-class devices.
+ .
+ This package contains the hidraw-based implementation of HIDAPI.
+
+Package: libhidapi-hotplug-libusb0
+Architecture: amd64
+Version: 0.15.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: hidapi-hotplug
+Maintainer: Adam Honse <calcprogrammer1@gmail.com>
+Installed-Size: 58
+Depends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.23~)
+Filename: pool/main/libhidapi-hotplug-libusb0_0.15.0-1_trixie_amd64.deb
+Size: 15184
+MD5sum: 31614e71443de0ca425cf2d2263a6844
+SHA1: f9e0b8f106858799b84da65ff7aa74ad068e3f23
+SHA256: ff4c563d396a80acd876454bf831af3e6578e4bd1d0b5b47990f75e6577450a6
+SHA512: 0817d442148d706cbaeaa34f0d54a4f05109a026bcfda5d6934108c39961a657dbad39ed655254ec434d9239fc90d7e337754ed14c5587a11f759902f93f4736
+Homepage: https://gitlab.com/OpenRGBDevelopers/hidapi-hotplug.git
+Description: Multi-Platform library for communication with HID devices with hotplug support (libusb backend)
+ HIDAPI is a multi-platform library enabling applications to easily
+ interface with Bluetooth and USB HID-class devices.
+ .
+ This package contains the libusb-based implementation of HIDAPI.
+
+Package: libpixman-1-0
+Architecture: amd64
+Version: 0.46.4-1~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 753
+Depends: libc6 (>= 2.29)
+Filename: pool/main/libpixman-1-0_0.46.4-1~bpo13+sekai1_amd64.deb
+Size: 261604
+MD5sum: a716457c38ef29b311f6645b96fb4257
+SHA1: 4ad232529322dc1294c65f18c797b6d692566ac6
+SHA256: f83ead0006763284f1da49ebdbd131e8bbd6864eb1a00d45aaf4153d00be0505
+SHA512: 4555437d4a9ee7b6cbb48aa13cd79036c89c69ebcd11d7f06df9dba33f499a35bfdd1c009d8b279f76ba51180edc129f8ce44ad31dd509fd046126f330007e20
+Homepage: http://pixman.org/
+Description: pixel-manipulation library for X and cairo
+ A library for manipulating pixel regions -- a set of Y-X banded
+ rectangles, image compositing using the Porter/Duff model
+ and implicit mask generation for geometric primitives including
+ trapezoids, triangles, and rectangles.
+
+Package: libplymouth5
+Architecture: amd64
+Version: 24.004.60-5+sekai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: plymouth
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 489
+Depends: libc6 (>= 2.38), libevdev2 (>= 0.9.1), libpng16-16t64 (>= 1.6.46), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0)
+Breaks: plymouth (<< 0.9.2-1~)
+Replaces: plymouth (<< 0.9.2-1~)
+Filename: pool/main/libplymouth5_24.004.60-5+sekai2_amd64.deb
+Size: 126024
+MD5sum: 674646ee14d4aa49e07bd55663c31337
+SHA1: 6882408b1d7cd85bee0d9a36bcfb1e766dd6eeb8
+SHA256: d3749a5db70e0e5fd959e2d310db9472d87a195d174a948d84732e6d2cac35d5
+SHA512: 8068af65c91b9fe122779058f6dd406fe28bbc5c20b6eb56c2e1ecb3d38a8ba981973254ff5383c1768d37c869543b059ad000171e69866b5cedfecec703eb68
+Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
+Description: graphical boot animation and logger - shared libraries
+ Plymouth is an application that runs very early in the boot process
+ (even before the root filesystem is mounted!) that provides a graphical
+ boot animation while the boot process happens in the background.
+ .
+ This package contains the shared libraries.
+
+Package: libscenefx-0.5
+Architecture: amd64
+Version: 0.5+ds-1~bpo13+sekai69
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: scenefx
+Maintainer: Damian Daniel <damian@danielovci.net>
+Installed-Size: 208
+Depends: libc6 (>= 2.29), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 7.11~1), libgles2, liblcms2-2 (>= 2.6), libpixman-1-0 (>= 0.44.0), libwayland-server0 (>= 1.24.0), libwlroots-0.20 (>= 0.20.0~)
+Filename: pool/main/libscenefx-0.5_0.5+ds-1~bpo13+sekai69_amd64.deb
+Size: 68448
+MD5sum: 29334b6d221589c138bb1927eb7626a6
+SHA1: 5b13f5fb50eec550e74248f8373bc08c7edd5c94
+SHA256: d4717e4bc57b929489bd835019bcc96bf5995f3451c4389f829514750fe3eafa
+SHA512: 74d349895b5d8837ce23971e879142d8532ce0b9925e6fafe9856163ac84bad0868316bb79c753ba82971fcf30537cbc8932397d6c1248892e6f8a55b390edad
+Homepage: https://github.com/wlrfx/scenefx
+Description: wlroots scene-graph renderer with eye-candy effects (shared library)
+ SceneFX replaces the renderer behind the wlroots scene-graph API with a
+ custom FX renderer, adding effects such as blur, drop shadows, and
+ rounded corners to surfaces in Wayland compositors, while keeping the
+ simplicity of the original scene API.
+ .
+ This package contains the shared library.
+
+Package: libwayland-client0
+Architecture: amd64
+Version: 1.26.0-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 95
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/main/libwayland-client0_1.26.0-1~bpo13+1_amd64.deb
+Size: 29900
+MD5sum: c76033d2cf90f06af104721b773f889a
+SHA1: a8bbed19622e46d49a6a141f2e60845138ef90be
+SHA256: 450701a854e307fd7d37d5e4e6dda4afe706bf5e3bf9fbe8c7d31e1d7f39d705
+SHA512: 82ac4d07f28ddc03965fb3b45924eed05330d436b9678386190b1097ad483318cac5c8e4aa395479574a7f0e4cfb25e14b7acb51fbf0706b291295c561bbd7d4
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - client library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the client side of
+ the Wayland protocol.
+
+Package: libwayland-cursor0
+Architecture: amd64
+Version: 1.26.0-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 51
+Depends: libc6 (>= 2.28), libwayland-client0 (>= 1.20.0)
+Filename: pool/main/libwayland-cursor0_1.26.0-1~bpo13+1_amd64.deb
+Size: 12344
+MD5sum: 87a11499edd864b316fdcac603495f1b
+SHA1: b93f131a026c82b9a6a9e914812e952c7997ba95
+SHA256: c4617c1eee248d120a823b910d38a1f28e6666f2f61323f0ad5e5589b818ee63
+SHA512: fc4ace294cddb8d36a393e6a1321c95ed4201aa29f027117b65aede7e1c57fa5ae496b30761a4eaa59f20ba3b37e260087ffff66d9a564ce10cd1bd60d433d7a
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - cursor library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships a helper library to manage cursors.
+
+Package: libwayland-egl1
+Architecture: amd64
+Version: 1.26.0-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 30
+Depends: libc6 (>= 2.2.5)
+Filename: pool/main/libwayland-egl1_1.26.0-1~bpo13+1_amd64.deb
+Size: 6316
+MD5sum: 03aa8f751849c14cc4832aeaf0fa7219
+SHA1: 8d23bb71e15ac65f6ba9059da2d7a0d4f9ba764c
+SHA256: fe16fe578991a3022a8fbf4c7e4865b35034651c299ecb37057c59107a67d8c5
+SHA512: f68a8a956e51a82a55aa379c1b19285540eb7be93a66830f7aa3c74ea9bf7592c68e549dc0cd04b956253d3820a31854ee937bb2a628acdce4c81e48801d7a87
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - EGL library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the Wayland EGL platform
+ of the Wayland protocol.
+
+Package: libwayland-server0
+Architecture: amd64
+Version: 1.26.0-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 113
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/main/libwayland-server0_1.26.0-1~bpo13+1_amd64.deb
+Size: 36920
+MD5sum: 6d5bc12e5def25fffb8e28a987b65f27
+SHA1: d07b5831caa859dab3fb116e18aa65f7e62ddaa7
+SHA256: 7101739c9ec2315a8ce07623e99de913d7d2d749c687f9b04cbfc8b0a2d1ad95
+SHA512: 24e7dd7551ec5548aa685b02267f767aa3d7d2c0419e0213313802a5e1b37042c08445f3027ac321b132e032274018f4a902b4d11df1611ee8a29c4f721d8d0b
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - server library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the server side of
+ the Wayland protocol.
+
+Package: libwlroots-0.20
+Architecture: amd64
+Version: 0.20.2-1~bpo13+sekai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1439
+Depends: libc6 (>= 2.38), libdisplay-info2 (>= 0.2.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Filename: pool/main/libwlroots-0.20_0.20.2-1~bpo13+sekai1_amd64.deb
+Size: 436204
+MD5sum: d8a759f79f60b53a1c949ddb0f139f42
+SHA1: 30052ce02fb446bdb030f8a532e8679226a146a2
+SHA256: dba83e7d94770fb10978039efe4896d0f8d91736f9efe94e6921b250091cfdd4
+SHA512: afc6fa43c4ae1568c7fe24c2d5eb0dd6cb781e5e31fe88fb1e0441792127b2ef4c8190d6171965f87805e616cbbcfb0e87d05ec385662fc3e9e89da45bf5d382
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
+Package: libxkbcommon-x11-0
+Architecture: amd64
+Version: 1.13.1-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 69
+Depends: libxkbcommon0 (= 1.13.1-1~bpo13+1), libc6 (>= 2.38), libxcb-xkb1, libxcb1 (>= 1.6)
+Filename: pool/main/libxkbcommon-x11-0_1.13.1-1~bpo13+1_amd64.deb
+Size: 21000
+MD5sum: 0d053dd89efdc448f5fe1cd2a8f6d307
+SHA1: eb0bf4b0b2096e6e66d1173e2c498db1a29b000b
+SHA256: 9640dcdbd1c6e225992e0fff78b504276cf51376e2a15ae0133f02592943966e
+SHA512: ef30b41a1df41f4ae907144f854298a02c352a30d4f5d6c5636b95d6d5e822603df3c17c5c03f06957d0e269489899b2c98b6bedeab9172dc0f94d75337d0cca
+Homepage: https://www.xkbcommon.org/
+Description: library to create keymaps with the XKB X11 protocol
+ This package provides an add-on library called xkbcommon-x11, to support
+ creating keymaps with the XKB X11 protocol, by querying the X server directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon0
+Architecture: amd64
+Version: 1.13.1-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 401
+Depends: xkb-data, libc6 (>= 2.38)
+Filename: pool/main/libxkbcommon0_1.13.1-1~bpo13+1_amd64.deb
+Size: 147124
+MD5sum: 3e8a47e867faaf6d1b80e9762282046b
+SHA1: 8c4dd5f1a07d4e5c6f6dfb9517c8996d854a802d
+SHA256: 55c94c70edbf695e26de90841c39af2a4c47f0796fdb25a461cdb2017540f3cd
+SHA512: f0bc1b14e5a66976e991701d5d0906cae725d65d6d5c0f0f2b1239dbe766bc345f8acc2a1833e07f0ea6ea7e51e92cc921d0f2f38fe3b7226288e9c3b114a6be
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - shared library
+ This package provides a library to handle keyboard descriptions, including
+ loading them from disk, parsing them and handling their state. It's mainly
+ meant for client toolkits, window systems, and other system applications;
+ currently that includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbregistry0
+Architecture: amd64
+Version: 1.13.1-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 59
+Depends: libxkbcommon0 (= 1.13.1-1~bpo13+1), libc6 (>= 2.38), libxml2 (>= 2.7.4)
+Filename: pool/main/libxkbregistry0_1.13.1-1~bpo13+1_amd64.deb
+Size: 17296
+MD5sum: 20f84f178957723f8dcdf85ee97ecbb3
+SHA1: 22e34539a0cefc40dcecdacbab0fbf38519b5b48
+SHA256: 875aae743015fc40e18d26f801e79d61898c0322e33392e38c90faf37ec74124
+SHA512: fb9333d7df93740411c6b6c60450d542f0db1f67b4a1a2533fa0bcf7764acf55c9648a9da43b4acd2f7b2e09ad8a1c68de8054878598a596bd496237f676ea60
+Homepage: https://www.xkbcommon.org/
+Description: library to query available RMLVO
+ This package provides an add-on library called xkbregistry, which is used
+ to query available RMLVO instead of parsing evdev.xml directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxml2-16
+Architecture: amd64
+Version: 2.15.4+dfsg-1~bpo13+1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 1596
+Depends: libc6 (>= 2.38), zlib1g (>= 1:1.2.2.3)
+Conflicts: w3c-dtd-xhtml
+Breaks: libxml-libxml-perl (<< 2.0207+dfsg+really+2.0134-3~)
+Filename: pool/main/libxml2-16_2.15.4+dfsg-1~bpo13+1_amd64.deb
+Size: 635276
+MD5sum: 5b344341c7bd5a8c42893fbabe8e2411
+SHA1: 79ec1d5427924d4b861f18df3850098518e74b22
+SHA256: 52e8797bbcff484dcbbc977b0bf9a2d73864e207c0568343b1785842c4bc7e23
+SHA512: f01452e53e6b799f56faffe91d44403157755c82a98b6fe060b22d1593bacbbb24343a3e41a514888dc12a698eb94bb728ea285e3b73c5f3b5ea398633e61ec6
+Homepage: http://xmlsoft.org
+Description: GNOME XML library
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package provides a library providing an extensive API to handle
+ such XML data files.
+
+Package: openrgb
+Architecture: amd64
+Version: 1.0.0+sekai1
+Priority: optional
+Section: misc
+Maintainer: Adam Honse <calcprogrammer1@gmail.com>
+Installed-Size: 14408
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libhidapi-hotplug-hidraw0 (>= 0.15.0), libmbedcrypto16 (>= 3.6.0), libmbedtls21 (>= 3.6.0), libmbedx509-7 (>= 3.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.8.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 14), libusb-1.0-0 (>= 2:1.0.16), udev, libhidapi-hotplug-libusb0
+Recommends: openrgb-dkms-drivers
+Conflicts: openrgb-udev
+Filename: pool/main/openrgb_1.0.0+sekai1_amd64.deb
+Size: 3389472
+MD5sum: 8f0badbf42a0d0320d911220b508a804
+SHA1: 94eb0a76116d070df246d4fce1d65c4454a98baf
+SHA256: 1513f9eb740f147f29ebe4e86cf848fcbc72a974d641b50ed685d994b53f3804
+SHA512: 521b04ce4f8ee6ca34ec141bd14c62131837ac6333e992a6325d868d0629d0889c5cddfe5f4b86f6004115f2bbdc56c9331237fd926cab94c292a5c870eaba7b
+Homepage: https://gitlab.com/CalcProgrammer1/OpenRGB
+Description: Open source RGB lighting control
+ OpenRGB controls RGB lighting
+
+Package: plymouth-label
+Architecture: amd64
+Version: 24.004.60-5+sekai2
+Priority: optional
+Section: misc
+Source: plymouth
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 62
+Depends: plymouth (= 24.004.60-5+sekai2), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libfreetype6 (>= 2.2.1), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libplymouth5 (>= 23.360.11)
+Breaks: plymouth-themes (<< 0.9.2-5~)
+Replaces: plymouth-themes (<< 0.9.2-5~)
+Filename: pool/main/plymouth-label_24.004.60-5+sekai2_amd64.deb
+Size: 17492
+MD5sum: da19cd15e3e4e46d34a461f6cbff69d0
+SHA1: 4cb974a6d47eb55072b23f91ed0cb5ae979becd6
+SHA256: f58f4eb0bbd22fce70918ecaae0ea65856d2acd73011e64b92f4863436b011f7
+SHA512: 6b2f3b2ee429c9e92b9d72d55e771800f3f306d8c69b1a39eb974291537f66fd7f60b16af55a468da94f149a006f9e04cca936515f623a823934dbcf4b0f6f61
+Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
+Description: boot animation, logger and I/O multiplexer - label control
+ Plymouth provides a boot-time I/O multiplexing framework - the most obvious
+ use for which is to provide an attractive graphical animation in place of
+ the text messages that normally get shown during boot. (The messages are
+ instead redirected to a logfile for later viewing.) However, in event-driven
+ boot systems Plymouth can also usefully handle user interaction such as
+ password prompts for encrypted file systems.
+ .
+ This package contains the label control, used by various graphical themes
+ to render text.
+
+Package: plymouth-themes
+Architecture: amd64
+Version: 24.004.60-5+sekai2
+Priority: optional
+Section: misc
+Source: plymouth
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 1129
+Provides: plymouth-theme, plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner
+Depends: fontconfig, fontconfig-config, fonts-cantarell, fonts-dejavu-core, plymouth (= 24.004.60-5+sekai2), plymouth-label (= 24.004.60-5+sekai2), libc6 (>= 2.38), libplymouth5 (>= 23.360.11)
+Conflicts: plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner
+Breaks: libfontconfig1 (<< 2.13.0-5~), plymouth-drm (<< 0.9.0-6~)
+Replaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner
+Filename: pool/main/plymouth-themes_24.004.60-5+sekai2_amd64.deb
+Size: 787416
+MD5sum: 9d2e450bb73a43d44aa6789c51049379
+SHA1: a655bd90ccf323a5c8726194225d9a94000ccbc6
+SHA256: e6de641f04d773ff12b987231ec9d0d2170c418fed81aacb6ad5485b3d8bd7a5
+SHA512: b120b06a0ed6ab1100da754380cfca41c6df0c762bd39c304ee79a2a1b0b4323c4529e93b1f9c53f427e8280f65e32e8b5843b6d486252f0ac77b66d9b549ee1
+Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
+Description: boot animation, logger and I/O multiplexer - themes
+ Plymouth provides a boot-time I/O multiplexing framework - the most obvious
+ use for which is to provide an attractive graphical animation in place of
+ the text messages that normally get shown during boot. (The messages are
+ instead redirected to a logfile for later viewing.) However, in event-driven
+ boot systems Plymouth can also usefully handle user interaction such as
+ password prompts for encrypted file systems.
+ .
+ This package provides the following themes:
+ .
+  * fade-in: features a centered logo that fades in and out while stars twinkle
+    around the logo during system boot up.
+  * glow: features a pie chart as progress indicator.
+  * script: features a simple base theme.
+  * solar: features a blue flamed sun with animated solar flares.
+  * spinfinity: features a centered logo and animated spinner that spins in the
+    shape of an infinity sign.
+  * spinner: features a simple theme with a small spinner on a dark background.
+
+Package: plymouth
+Architecture: amd64
+Version: 24.004.60-5+sekai2
+Priority: optional
+Section: misc
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 763
+Depends: init-system-helpers (>= 1.18), initramfs-tools | dracut, systemd (>= 232-8~) | elogind, udev (>= 232-8~), libc6 (>= 2.38), libdrm2 (>= 2.4.47), libplymouth5 (>= 23.360.11)
+Suggests: desktop-base, plymouth-themes
+Conflicts: console-common
+Breaks: mawk (<< 1.3.4), plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)
+Replaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)
+Filename: pool/main/plymouth_24.004.60-5+sekai2_amd64.deb
+Size: 142584
+MD5sum: de2d3b4c0ebc631d903641b7d04d1b8f
+SHA1: 6aa3d2cfe11dd819924194565c4457639a2271ce
+SHA256: 423bc29745a11ed9914ae65e67a747cf6063b91f8aeef0706ef6fed0771eabbb
+SHA512: 4d33fead6c16fff8bc14142f6afd45f7f2fb1c525691c77787e0af3a29f2195443ddcffbe408c744a17eca3f18c8809a54bed490afe39d1c34512c95afa404d4
+Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
+Description: boot animation, logger and I/O multiplexer
+ Plymouth provides a boot-time I/O multiplexing framework - the most obvious
+ use for which is to provide an attractive graphical animation in place of
+ the text messages that normally get shown during boot. (The messages are
+ instead redirected to a logfile for later viewing.) However, in event-driven
+ boot systems Plymouth can also usefully handle user interaction such as
+ password prompts for encrypted file systems.
+ .
+ This package provides the basic framework, enabling a text-mode animation.
+
+Package: sekai-de
+Architecture: all
+Version: 0.2.0+20261212.1227-sekai1
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: sekai-shell (= 0.2.0+20261212.1227-sekai1),
+ worldlink-legacy (>= 0.50.1-sekai71), hyprbars (>= 0.50.0-sekai71), hyprexpo (>= 0.50.0-sekai71), xwayland,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr,
+ swaybg, swayidle, swaylock, grim, slurp, wf-recorder, wl-clipboard, cliphist, libnotify-bin,
+ brightnessctl, playerctl, wtype, pkexec,
+ xserver-xorg-core, xserver-xorg-video-fbdev, xserver-xorg-input-libinput, xserver-xorg-legacy,
+ xinit, xauth, x11-xserver-utils, xfwm4, xfconf, sxhkd, xcape, xsecurelock, xss-lock, maim, slop, xclip,
+ xdotool, gir1.2-wnck-3.0,
+ greetd, gnome-keyring, libpam-gnome-keyring, libpam-runtime, dbus-user-session,
+ ibus, ibus-wayland, ibus-hangul, gir1.2-ibus-1.0, ibus-gtk3, ibus-gtk4,
+ fonts-pretendard, fonts-nanum, fonts-jetbrains-mono, fonts-noto-color-emoji,
+ papirus-icon-theme, adwaita-icon-theme, dmz-cursor-theme,
+ gvfs, gvfs-backends, udisks2, libarchive-tools, xdg-user-dirs, wvkbd,
+ orca, speech-dispatcher-espeak-ng
+Breaks: sekai-desktop (<< 0.2.0+20261212.1227-sekai1)
+Replaces: sekai-desktop (<< 0.2.0+20261212.1227-sekai1)
+Filename: pool/main/sekai-de_0.2.0+20261212.1227-sekai1_all.deb
+Size: 23956156
+MD5sum: 0434006ccb5ababcd0f2639b4bcf7bb5
+SHA1: 0506e39b62c29a862d545c279383215d79eee12f
+SHA256: 0052dd246ea15fee52726cd08bc0b6456f552d331431b25ce8521195e641457f
+SHA512: cf503eae3b1f50352861622cbe7ea0d7d78d7559024965be9665f01ce3f499d8d76fce425bcda4bddcba2371419619cdf7d095968cfa019018857ad2b4a14d3c
+Description: SekaiDE - the SekaiOS desktop environment
+ The desktop session of SekaiOS: login screen, lock screen, first-boot
+ setup, compositor configuration for WorldLink, GTK themes, icons,
+ wallpapers, menus and the helpers behind them. Pulls in sekai-shell
+ (taskbar, start menu, settings and apps) and the WorldLink compositor.
+ Works on its own on Debian 13; SekaiOS adds sekaios-base on top.
+
+Package: sekai-desktop
+Architecture: all
+Version: 0.2.0+20261212.1227-sekai1
+Priority: optional
+Section: metapackages
+Maintainer: SekaiOS <sekai@localhost>
+Depends: sekai-de (= 0.2.0+20261212.1227-sekai1), sekaios-base (= 0.2.0+20261212.1227-sekai1), sekai-shell (= 0.2.0+20261212.1227-sekai1),
+ sekai-labwc,
+ binutils, foot, fuzzel, xterm,
+ firmware-amd-graphics, firmware-intel-graphics, firmware-nvidia-graphics, firmware-misc-nonfree,
+ firmware-iwlwifi, firmware-realtek, firmware-atheros, firmware-mediatek, firmware-sof-signed,
+ open-vm-tools,
+ pipewire, pipewire-audio, pipewire-pulse, wireplumber,
+ network-manager-l10n, wpasupplicant, wireless-regdb, iw, ntfs-3g, exfatprogs,
+ bluez, wlsunset,
+ cups, cups-client, cups-ipp-utils, avahi-daemon, libnss-mdns, ipp-usb,
+ qt6-wayland, wayland-utils, fonts-dejavu, fonts-symbola, locales,
+ libgl1-mesa-dri, libegl-mesa0, mesa-utils
+Recommends: htop, tmux, tree, ncdu, vim, nano, git, curl, wget,
+ bash-completion, less, man-db, sekai-wine-11.0,
+ chromium, cups-pk-helper,
+ webp-pixbuf-loader, heif-gdk-pixbuf, libavif-gdk-pixbuf,
+ poppler-utils
+Conflicts: fnott
+Filename: pool/main/sekai-desktop_0.2.0+20261212.1227-sekai1_all.deb
+Size: 5724
+MD5sum: 20fa2f44917cecff3e0ee004f4f42603
+SHA1: fdc5cdde9c3fd1144b02f5674e1c9201654a6d0b
+SHA256: f7be8ba714348dd5bf2c2740add6bab4856135c1a1e3df48708f710591a2ff5a
+SHA512: 6a94f801c407187efe3d086db304b0c4591457fdee38ad843f9a3a529c008ef261c8b1327d83c35442e7930547dd8044f92cbc8c316d2eff87ce65bfd4137db1
+Description: SekaiOS desktop (metapackage)
+ Everything that makes up SekaiOS: the SekaiDE desktop environment
+ (sekai-de, sekai-shell, WorldLink), the SekaiOS base system
+ (sekaios-base) and the default set of drivers, firmware, printing,
+ sound, network and applications.
+
+Package: sekai-installer
+Architecture: all
+Version: 0.2.0+20261212.1227-sekai1
+Priority: optional
+Section: admin
+Maintainer: SekaiOS <sekai@localhost>
+Depends: sekai-shell (= 0.2.0+20261212.1227-sekai1), sekai-desktop (= 0.2.0+20261212.1227-sekai1),
+ gdisk, parted, dosfstools, e2fsprogs, squashfs-tools, efibootmgr,
+ util-linux, whiptail, sudo, python3-gi
+Filename: pool/main/sekai-installer_0.2.0+20261212.1227-sekai1_all.deb
+Size: 41160
+MD5sum: e68649bdd030fc4c94abac90febed7f5
+SHA1: b1fb68ce2ae9ea1693023409b528942ac12520a9
+SHA256: bcc0bba8b6676a69cf26ec5768830b778b5efc88de8f2dffe5fd4fcc25a428d2
+SHA512: 9017eab3d0faf7ce7303621ed31447e07f243643b19636b3591e6a1c0d5b3e4fcc2d6c4bd95bf5a07a911106115c6fe9f834cedc9ae7a306c974289bd19e4388
+Description: SekaiOS installer
+ Graphical installer used from the SekaiOS live session. Installs the
+ system to a whole disk with its own EFI system partition, or into free
+ space next to another operating system (sharing its EFI system
+ partition). Account, region and network are configured on first boot.
+
+Package: sekai-labwc
+Architecture: all
+Version: 0.1.3+wl69-sekai1
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: worldlink (>= 1:0.20.3-1~bpo13+sekai69), wlr-randr, wlopm, python3-pywayland, python3-cffi-backend, sekai-winshot (>= 0.2.0), sekai-de (>= 0.2.0+20261206.0930)
+Filename: pool/main/sekai-labwc_0.1.3+wl69-sekai1_all.deb
+Size: 1296
+MD5sum: 8e28e8384612654b718e6aacb55070c0
+SHA1: 96aac9bf64e8934965e4c44cdfdfb05be46d14ba
+SHA256: b926401e8d7ebf4410626c5828d2323858a4705c9f1e9e8ce205dfc4ad816f19
+SHA512: 8e33a33c7739648066984a76df030c64a224f338c283753194812ef1c7a80968d7114abc47c8bec61a17243a27a60cd07381b11344566097e36604b2d27807fc
+Description: SekaiOS WorldLink session (the default compositor)
+ Pulls in WorldLink, the SekaiOS fork of the labwc compositor (SceneFX
+ effects, animations, accessibility, the sekai-shell protocol), and the
+ tools the SekaiOS shell uses on it. WorldLink is the default; WorldLink
+ Legacy (the earlier Hyprland fork) can be chosen in Settings, or by
+ writing "worldlink-legacy" to ~/.config/sekai/compositor (per user) or
+ /etc/sekai/compositor (system wide, also the login screen).
+
+Package: sekai-shell
+Architecture: all
+Version: 0.2.0+20261212.1227-sekai1
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Provides: polkit-1-auth-agent, notification-daemon
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0,
+ gir1.2-gtklayershell-0.1, worldlink, kitty, foot, fuzzel,
+ adwaita-icon-theme, papirus-icon-theme, swaybg, swayidle,
+ gir1.2-gtksessionlock-0.1, libgtk-session-lock0, python3-pampy,
+ libglib2.0-bin, sekai-winshot, gir1.2-gudev-1.0, pulseaudio-utils,
+ gir1.2-gtksource-4, gir1.2-polkit-1.0, gir1.2-gcr-4,
+ appstream, gir1.2-appstream-1.0, gir1.2-gtk-4.0, gir1.2-vte-3.91,
+ fonts-jetbrains-mono, fonts-nanum
+Recommends: wireplumber, swaylock, gir1.2-flatpak-1.0
+Filename: pool/main/sekai-shell_0.2.0+20261212.1227-sekai1_all.deb
+Size: 767092
+MD5sum: 77ffa152888e1c677eed5943de69ff92
+SHA1: 0ba6051235f6ac7e383f83e68974e01c39ae4da4
+SHA256: 541a82ec3f02b3dd4ebfb1f427d459989d98705d6031d19a1c1a4ef3908d01d0
+SHA512: 023965fe83c5e8e4ea65763729c55992f03d92738706482d65786e17a877f346ce31192c98a9ab1fcb8674e6fba35a8f80435610db69095f242971af9db067a9
+Description: SekaiOS desktop shell
+ Panel, taskbar, start menu and the system settings app for
+ SekaiOS, built on gtk-layer-shell and the WorldLink (Hyprland) IPC.
+
+Package: sekai-wine-11.0
+Architecture: amd64
+Version: 11.0-sekai1
+Priority: optional
+Section: otherosfs
+Maintainer: SekaiOS <kbktw0705@gmail.com>
+Installed-Size: 498084
+Depends: libasound2t64 (>= 1.0.16), libavcodec61 (>= 7:7.1.5), libavformat61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.8.0), libgstreamer1.0-0 (>= 1.14.0), libpcsclite1 (>= 1.3.3), libpulse0 (>= 0.99.1), libsane1 (>= 1.0.27), libudev1 (>= 183), libunwind8, libusb-1.0-0 (>= 2:1.0.21), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libx11-6, libxext6, libxkbcommon0 (>= 1.0.0), libxkbregistry0 (>= 1.0.0), ocl-icd-libopencl1 | libopencl-1.1-1 | libopencl1, ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1, libfreetype6, libfontconfig1, libgnutls30t64, libvulkan1, libgl1, libegl1, libx11-6, libxcursor1, libxi6, libxrandr2, libxinerama1, libxcomposite1, libxfixes3, libxrender1, libxxf86vm1, libdbus-1-3
+Recommends: libsdl2-2.0-0, libcups2t64, libkrb5-3, libgssapi-krb5-2, libv4l-0t64, libodbc2, gstreamer1.0-plugins-good, mesa-vulkan-drivers
+Filename: pool/main/sekai-wine-11.0_11.0-sekai1_amd64.deb
+Size: 65742076
+MD5sum: 5173faf8c457e17bdbb24bc6c6d2668a
+SHA1: 8ff7e0d60d11cb3f53a27a486a290936e683fcea
+SHA256: 72a9b88393cd74cc4b33e78e6c89e1a59fb8dcbb62e60113508e02f961970c03
+SHA512: dc22ab52e8702d58d502ca37cff305593e84cb99bb2cd4cb0e87d6178e561f8b2a8bd079e681bb13ddc30047a753e5fb575d3bbecd58bb0a2159433048e63135
+Homepage: https://www.winehq.org/
+Description: Wine 11.0 engine for SekaiOS (WoW64)
+ Unmodified Wine 11.0 built for SekaiOS in WoW64 mode, so 32-bit
+ Windows programs run without i386 multiarch libraries. Installed under
+ /usr/lib/sekai/wine/wine-11.0 so several engine versions can live side by side; the SekaiOS
+ Windows app manager picks the engine per app.
+
+Package: sekai-winshot
+Architecture: amd64
+Version: 0.2.1-sekai1
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libwayland-client0
+Filename: pool/main/sekai-winshot_0.2.1-sekai1_amd64.deb
+Size: 7644
+MD5sum: 76988ec19fec8fb8e09479bd7a87fe8a
+SHA1: 3ad4325d8b8f1b03c025e4d0fa98a78e44b0437b
+SHA256: 94121ee282fd6dca8ede7313e26ca7af1f8e1c11a801efda5519ee437421bfb3
+SHA512: 181d5e507bca9b98606f894b7b66ba04159acb37768a199ae76a69bf486b99bf307f4c1e963e2b053d6acb1afb779dd32bd34751d373025361865491d486d779
+Description: SekaiOS window preview capture helper
+ Captures a single window and prints a downscaled RGBA image, for the taskbar
+ window previews and the task view. Uses hyprland-toplevel-export-v1 on
+ Hyprland and ext-image-copy-capture on other compositors (labwc).
+
+Package: sekaicomp
+Architecture: all
+Version: 0.50.1-sekai71
+Priority: optional
+Section: oldlibs
+Maintainer: SekaiOS <sekai@localhost>
+Depends: worldlink-legacy (>= 0.50.1-sekai71)
+Filename: pool/main/sekaicomp_0.50.1-sekai71_all.deb
+Size: 1144
+MD5sum: 09f982b7109faea1f7994b8c33278977
+SHA1: eda3560bd187648b740ea0d659cb37dfca50808c
+SHA256: b9447125f84545e473df43ea15f6afbdf04344d7bd3c284e4db4ce4d48737127
+SHA512: 93262a7432f72f5f77c813f4e840901ea0d09c08d7f2242ff892c3d1b360dc787096ace1bb4bcfd297a46e604907eb0648b42a6743f178bbb8b4163ec453feae
+Description: transitional package - the Hyprland fork is now worldlink-legacy (WorldLink Legacy)
+ SekaiOS renamed its Hyprland fork to WorldLink Legacy. This empty package
+ only moves installed systems over to worldlink-legacy; it can be removed.
+
+Package: sekaios-base
+Architecture: all
+Version: 0.2.0+20261212.1227-sekai1
+Priority: optional
+Section: admin
+Maintainer: SekaiOS <sekai@localhost>
+Depends: shim-signed, grub-efi-amd64-signed, grub-efi-amd64-bin, grub2-common, os-prober,
+ efibootmgr, mokutil, pciutils, openssl,
+ plymouth (>= 24.004.60-5+sekai1), plymouth-themes,
+ network-manager, systemd-resolved, flatpak, btrfs-progs, snapper, firewalld, power-profiles-daemon,
+ cryptsetup, cryptsetup-initramfs, systemd-cryptsetup, ntfs-3g, python3-hivex,
+ libtss2-esys-3.0.2-0t64, libtss2-rc0t64, libtss2-mu-4.0.1-0t64, libtss2-tcti-device0t64
+Breaks: sekai-desktop (<< 0.2.0+20261212.1227-sekai1)
+Replaces: sekai-desktop (<< 0.2.0+20261212.1227-sekai1)
+Filename: pool/main/sekaios-base_0.2.0+20261212.1227-sekai1_all.deb
+Size: 641412
+MD5sum: 1883a5598d9c75608f9424e8962a6fc7
+SHA1: 1c886968f55afa2fa0bb773dac363e25b6831e6e
+SHA256: fee786e90be2b0d02219071a19473e617eb9f3ddfaac2129566c75c9f806d113
+SHA512: d7009882c3d748a2984008c6e58032f3e52f575c56f037d2dc3d94065f4585858c50c815131f40eabb5511a6a17deee06d01ce7c889d13c8ae644775223c845e
+Description: SekaiOS base system
+ The distribution side of SekaiOS: os-release and branding, the boot
+ chain (shim + GRUB menu, Plymouth boot splash, initramfs and kernel
+ hooks), the signed SekaiOS update repository with its key, the update
+ helper, the Flathub remote and the NVIDIA driver installer behind
+ Settings > Graphics.
+
+Package: worldlink-legacy
+Architecture: amd64
+Version: 0.50.1-sekai71
+Priority: optional
+Section: x11
+Maintainer: SekaiOS <sekai@localhost>
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdrm2 (>= 2.4.116), libegl1, libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.3), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20240722, libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 0~20221013), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 0.8.0), hyprutils, hyprlang, hyprcursor, hyprgraphics, aquamarine, xwayland, binutils
+Breaks: hyprland (<< 0.50.1-sekai18), sekaicomp (<< 0.50.1-sekai24), worldlink (<< 1:0)
+Replaces: hyprland (<< 0.50.1-sekai18), sekaicomp (<< 0.50.1-sekai24), worldlink (<< 1:0)
+Filename: pool/main/worldlink-legacy_0.50.1-sekai71_amd64.deb
+Size: 3458440
+MD5sum: 0a9ed22e2e052fdcd92243a86ab67055
+SHA1: 98d971445f520a82967209affeddb097f5f6cac3
+SHA256: 8b824eeab350dcfc047b1211183fa256a341e2e49596e073f48123cb40a61cba
+SHA512: 8904ca5c5be409c4b96da764d65c0522e6c83f8b000b72680503c24b3ad780f25d29c353b6852741a11d8a638ee3d50c0362b9e6771ddfead860b7630f76ee7c
+Description: WorldLink Legacy - the former Wayland compositor of SekaiOS (a fork of Hyprland)
+ SekaiOS's earlier compositor, a fork of Hyprland 0.50.1. The current WorldLink
+ is a fork of labwc (package worldlink); this one stays as a fallback and can
+ be chosen in Settings > System > About ("WorldLink Legacy").
+
+Package: worldlink
+Architecture: amd64
+Version: 1:0.20.3-1~bpo13+sekai69
+Priority: optional
+Section: x11
+Source: labwc
+Maintainer: Lab Wayland Compositor Team <team+labwc@tracker.debian.org>
+Installed-Size: 965
+Provides: labwc
+Depends: libscenefx-0.5 (>= 0.5+ds-1~bpo13+sekai69), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.68.0+git20210214), libinput10 (>= 1.28.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.25.2), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-server0 (>= 1.23.0), libwlroots-0.20 (>= 0.20.0~), libxcb-ewmh2 (>= 0.4.2), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2-16 (>= 2.14.1)
+Suggests: foot | alacritty | x-terminal-emulator, kanshi, mako-notifier, swaybg, swayidle, waybar, xwayland
+Breaks: labwc (<< 1:0)
+Replaces: labwc (<< 1:0)
+Filename: pool/main/worldlink_0.20.3-1~bpo13+sekai69_amd64.deb
+Size: 355904
+MD5sum: 3d4c388f43140543e87da826e0d18a0c
+SHA1: c6ff6591e985f17974739dfec11a31da2c6f7cb6
+SHA256: 69c90a29147eec47307ad7e9ebdf7cda79aebbbe48ab599a8668efd92ed3d8b4
+SHA512: 9815a09f7957d39a7aeed0ea99a2c8a09d2ce4f19ef6a396f29dd66dd19aa9c1cc94225c5d1db611e25f323b7a069603767bbdbf670a53ad78bc0877476af305
+Homepage: https://labwc.github.io/
+Description: WorldLink - the Wayland compositor of SekaiOS (a fork of labwc)
+ Labwc is a wlroots-based window-stacking compositor for wayland, inspired by
+ openbox.
+ .
+ It is light-weight and independent with a focus on simply stacking windows
+ well and rendering some window decorations. It takes a no-bling/frills
+ approach and says no to features such as icons (except window buttons),
+ animations, decorative gradients and any other options not required to
+ reasonably render common themes. It relies on clients for panels, screenshots,
+ wallpapers and so on to create a full desktop environment.
+
+Package: xdg-desktop-portal-wlr
+Architecture: amd64
+Version: 0.7.1-2sekai1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 148
+Provides: xdg-desktop-portal-backend
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.109), libgbm1 (>= 21.3.0~rc1), libinih1 (>= 40), libpipewire-0.3-0t64 (>= 0.3.1), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), xdg-desktop-portal, pipewire
+Recommends: slurp | wofi | bemenu
+Filename: pool/main/xdg-desktop-portal-wlr_0.7.1-2sekai1_amd64.deb
+Size: 48028
+MD5sum: 88b14fa100edf5905c9b8f49afc00bff
+SHA1: 9ace20c67420787effc4c25c7a008a9823a56f32
+SHA256: e5aa144625a44af4f1fa6f080ade78b22fbd51c045251e08de822ef1ddb51081
+SHA512: 36e5364137eac879fb622afae76552be7742c50c6fd510ae22dd575ee0eabde98db7c96bd5c1b8c4dfc4b8926fd4de0e484cd64d6e014b3e5fe98beea911eb39
+Homepage: https://github.com/emersion/xdg-desktop-portal-wlr
+Description: xdg-desktop-portal backend for wlroots
+ Support for the screenshot, screencast, and possibly remote-desktop
+ xdg-desktop-portal interfaces for wlroots based compositors.
+

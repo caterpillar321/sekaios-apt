@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: hatsune
+Components: main
+Date: Sat, 19 Dec 2026 08:46:05 +0000
+Description: SekaiOS packages
+Label: SekaiOS
+Origin: SekaiOS
+Suite: hatsune
+MD5Sum:
+ 80a8639e4047a030cd66052d70163ada              174 Release
+ a6f6a41b9b8002debd4bbd09518503f5            56570 main/binary-amd64/Packages
+ 0a4fb5b5c862a68151817a777e04b56c            18755 main/binary-amd64/Packages.gz
+SHA1:
+ ab947052d65770977fa63856f6c42d39749d6e92              174 Release
+ b8bcd1acf800fde5bc8b1a1bfe9b45a57bfc3578            56570 main/binary-amd64/Packages
+ abba89da1585bbc2e0649db5174498901b03c4a6            18755 main/binary-amd64/Packages.gz
+SHA256:
+ d24547cc5f7458301ddc51f05b83d836cdfc7857a131d5e326aef18830ef3aae              174 Release
+ acf25e6115bc8d8025f3cfa1b8a8f1f4226a30c6628f412506237adea3e19985            56570 main/binary-amd64/Packages
+ 6e447cf19ece7e9da1c5e863145d43e9f97d912206fc47f55b265410bbfa1786            18755 main/binary-amd64/Packages.gz
+SHA512:
+ a50263a5e471536d0972a332c534dba3c433061f9b6b5b8ea14ea9a5d3e529069e26af17c1b38c5ec4613755d07eebb4b7cf4a91daa067361766708125d1d655              174 Release
+ 8bf81a7c12efbedb50dda671ab2fc269e9c1fffb8f6e899126f69d0eff949e812d0f1f8a6c08f7dd8286856d27a44baea7aade3dfc58d98e2df045f4f5949175            56570 main/binary-amd64/Packages
+ bb7cf23dca2680230576f8fa6318c80ca63d1f270182c854a6c96391fa116f37a94accb4af1eb4eb9917f74f16cea2ea79a44ecd7f18f2ec2af14545edef9bad            18755 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRw5//zsRhfrnEzLzDLaPu9ihA5HgUCayZETQAKCRDLaPu9ihA5
+Hmg0AP0WEV974Pm7Bihv6Io5DfC1W1vMvUvh1xm2+ogTXDZO/gEA39nUGZeWUz/E
+H/t/M/EmDcexsSYcm2uBUotUGOUiKAw=
+=0nZs
+-----END PGP SIGNATURE-----

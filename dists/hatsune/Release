@@ -1,0 +1,24 @@
+Architectures: amd64 all
+Codename: hatsune
+Components: main
+Date: Sat, 02 Jan 2027 13:35:21 +0000
+Description: SekaiOS packages
+Label: SekaiOS
+Origin: SekaiOS
+Suite: hatsune
+MD5Sum:
+ c85001429d2beafd47acd8b7f973d095              174 Release
+ c1f95e79f656e74a1fd5b97ce27166d4            71842 main/binary-amd64/Packages
+ 2c61e8bdc1b4fa04e62dbf7ecb3271d8            22204 main/binary-amd64/Packages.gz
+SHA1:
+ 6f697c24a97b4d5eaac35a8d94a522bdb6c6ba31              174 Release
+ c186729678cac33f5111cae377ea905ed4905eff            71842 main/binary-amd64/Packages
+ a782c31c7a3ae7128664840c878c2928c4fc1447            22204 main/binary-amd64/Packages.gz
+SHA256:
+ 83cbd23d1c122d9b560b843d02d31d84d0056c38ba5ecd05174b8aedd1c32942              174 Release
+ 0e0d02e65d7978676908713587c8153c51bbef3765379fb66401d10b7ef45b92            71842 main/binary-amd64/Packages
+ ac765fdfe31001583ba51cbeccd0f3ba6b43f4fe6a58af2c7f21469642cb28dc            22204 main/binary-amd64/Packages.gz
+SHA512:
+ ef0d3034cd2fdfc85e4a73689e36fd75a6ca1304c25a5cc912b582d4a118e548d3a9b23f866259fc08cf95fa9e1f2e0fb55bf8a82c015951066bead447e33ad4              174 Release
+ 91c3640a1ca4dd2622934d8c572f81c88049bb2468cdb79300406f8a23bf251121d3c24fcbbd52ef1959fff94dd161dc7e61de96d3a31942086f61d33d7558a5            71842 main/binary-amd64/Packages
+ 2b794af2b7324a235fd067a9d562e31318ca7ea3bd1b1c4f3e43286ac5d7ff7922d7d3f5ac8bf8048bd2fbe43cbb2b6957621bc20a3cb194a2f87d51d470ad9d            22204 main/binary-amd64/Packages.gz
